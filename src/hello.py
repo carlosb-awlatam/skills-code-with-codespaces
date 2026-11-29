@@ -1,1 +1,1 @@
-print("Hello GH-900 class !")
+print("Hello GH-900 class!")
